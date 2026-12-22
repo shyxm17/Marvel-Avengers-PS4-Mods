@@ -1,0 +1,99 @@
+{
+  "name": "Marvel's Avengers",
+  "id": "CUSA14030",
+  "version": "01.79",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Stop Companion Follow (True Offset)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11c97e0",
+          "on": "C3909090",
+          "off": "4883C720"
+        },
+        {
+          "offset": "11c97f0",
+          "on": "C3909090",
+          "off": "4883C720"
+        },
+        {
+          "offset": "1177050",
+          "on": "31C0C390",
+          "off": "554889E5"
+        },
+        {
+          "offset": "1192d60",
+          "on": "31C0C390",
+          "off": "554889E5"
+        }
+      ]
+    },
+    {
+      "name": "Hide Enemy & Companion Health Bars",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "26ac662",
+          "on": "006E656D",
+          "off": "456E656D"
+        },
+        {
+          "offset": "26ac6c7",
+          "on": "00657665",
+          "off": "4C657665"
+        },
+        {
+          "offset": "26ac6d0",
+          "on": "00756172",
+          "off": "47756172"
+        },
+        {
+          "offset": "26aca39",
+          "on": "0065616C",
+          "off": "6865616C"
+        },
+        {
+          "offset": "2691057",
+          "on": "00495F55",
+          "off": "55495F55"
+        },
+        {
+          "offset": "269108d",
+          "on": "00495F53",
+          "off": "55495F53"
+        }
+      ]
+    },
+    {
+      "name": "Hide Damage Numbers",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "26ac4de",
+          "on": "00616D61",
+          "off": "64616D61"
+        },
+        {
+          "offset": "26ac4f1",
+          "on": "00616D61",
+          "off": "64616D61"
+        },
+        {
+          "offset": "26ac501",
+          "on": "00616C75",
+          "off": "76616C75"
+        },
+        {
+          "offset": "26ac50a",
+          "on": "00616C75",
+          "off": "76616C75"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Custom"
+  ]
+}
